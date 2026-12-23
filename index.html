@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="sr">
 <head>
+  <title>Skijanje u Alpima i Val Thorens | Mapa Staza i Oprema — Stefan Bujic</title>
+  <meta name="description" content="Praktičan vodič za rekreativno skijanje, mapa staza, izbor opreme i ski-pasove u Val Thorensu i Les Trois Vallées.">
+  <meta property="og:title" content="Skijanje u Alpima i Val Thorens">
+  <meta property="og:description" content="Mapa staza, pancerice, brzina i planiranje ski vikenda.">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VAL THORENS</title>
-  <meta name="description" content="Praktičan vodič za rekreativno skijanje, izbor opreme, ski-pasove i staze u Val Thorensu i Les Trois Vallées.">
-  <meta name="keywords" content="skijanje, Val Thorens, ski oprema, ski pas, alpske staze">
   <meta name="author" content="Stefan Bujic">
+  <meta name="keywords" content="skijanje, Val Thorens, mapa staza, ski oprema, ski pas, alpske staze">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bujkeza.github.io/projekat/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.min.css">
-  <meta property="og:title" content="Skijanje u Alpima i Val Thorens">
-  <meta property="og:description" content="Vodič za staze, pancerice, brzinu i planiranje ski vikenda.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://stefanbujic.github.io/StefanBujicIT2026/">
   <!-- Google Analytics (GA4) placeholder - zameni G-XXXXXXXXXX svojim ID-jem -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>
@@ -25,50 +25,46 @@
 <body>
   <header class="site-header">
     <div class="container nav-row">
-      <a class="brand" href="#top">Ski Log</a>
+      <a class="brand" href="index.html">Ski Log</a>
       <nav aria-label="Glavna navigacija">
-        <a href="#staze" title="Staze Val Thorens">Staze</a>
-        <a href="#oprema" title="Ski oprema i flex">Oprema</a>
-        <a href="#plan" title="Planiranje puta">Planiranje</a>
+        <a href="index.html" title="Početna stranica">Početna</a>
+        <a href="staze.html" title="Mapa staza Val Thorens">Staze</a>
+        <a href="oprema.html" title="Ski oprema i flex">Oprema</a>
+        <a href="plan.html" title="Planiranje puta">Planiranje</a>
       </nav>
     </div>
   </header>
-
   <main id="top" class="container">
     <section class="hero">
-      <h1>Sve sto vam je potrebno za skijanje u Val Thorensu na jednom mestu</h1>
-      <p>Pregled staza, iznajmljivanja opreme i pripreme za duže ski-dane u Les Trois Vallées.</p>
+      <h1>Skijanje i alpske staze — Val Thorens</h1>
+      <p>Pregled mape staza, iznajmljivanja opreme i pripreme za duže ski-dane u Les Trois Vallées.</p>
       <div class="actions">
-        <a class="btn primary" href="#oprema">Proveri opremu</a>
+        <a class="btn primary" href="oprema.html">Proveri opremu</a>
+        <a class="btn secondary" href="staze.html">Mapa staza</a>
         <button id="shareBtn" class="btn secondary" type="button">Podeli stranicu</button>
-        <a class="btn secondary" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fstefanbujic.github.io%2FStefanBujicIT2026%2F" target="_blank" rel="noopener">Facebook Share</a>
+        <a class="btn secondary" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbujkeza.github.io%2Fprojekat%2F" target="_blank" rel="noopener">Facebook Share</a>
       </div>
     </section>
 
-    <section id="staze" class="card">
-      <h2>PREGLED STAZA</h2>
-      <p>Fokus na kontrolu brzine, carving i bezbedno spuštanje na visinama od 2.300m do 3200m.</p>
-      <img src="assets/val-thorens-slope.svg" alt="MAPA STAZA">
-    </section>
-
-    <section id="oprema" class="card">
-      <h2>Skije, pancerice i flex indeks</h2>
-      <p>Upoređivanje rentiranja i kupovine sopstvene opreme pre naredne sezone.</p>
-      <img src="assets/ski-gear.svg" alt="Skije i ski oprema za alpsko skijanje">
-    </section>
-
-    <section id="plan" class="card">
-      <h2>Logistika i ski-pas</h2>
-      <p>Kontakt i beleške za organizaciju puta: <a href="mailto:rent@bujkeskishop.rs">rent@bujkeskishop.rs</a></p>
+    <section class="grid-2">
+      <article class="card">
+        <h2><a href="staze.html">Mapa staza i sektori</a></h2>
+        <p>Plave, crvene i crne staze na preko 2.300 m, Péclet, Cime Caron i Plein Sud.</p>
+        <img src="assets/val-thorens-piste-map.svg" alt="Mapa ski staza Val Thorens u Francuskim Alpima">
+        <p class="source-note">Izvor mape: Wikimedia Commons (Val Thorens ski resort map).</p>
+      </article>
+      <article class="card">
+        <h2><a href="oprema.html">Skije i pancerice</a></h2>
+        <p>Kompletna oprema: carving skije, štapovi, pancerice, kaciga, naočare i rukavice.</p>
+        <img src="assets/ski-equipment.svg" alt="Kompletna alpska ski oprema na snegu">
+      </article>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="container">
-      <p>© 2026 Стефан Бујић ИТ73/24</p>
+      <p>2026 - Стефан Бујић ИТ73/24</p>
     </div>
   </footer>
-
   <script src="app.min.js" defer></script>
 </body>
 </html>
