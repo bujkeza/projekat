@@ -1,25 +1,29 @@
 <!DOCTYPE html>
 <html lang="sr">
 <head>
-  <title>Skijanje u Alpima i Val Thorens | Mapa Staza i Oprema — Stefan Bujic</title>
-  <meta name="description" content="Praktičan vodič za rekreativno skijanje, mapa staza, izbor opreme i ski-pasove u Val Thorensu i Les Trois Vallées.">
-  <meta property="og:title" content="Skijanje u Alpima i Val Thorens">
-  <meta property="og:description" content="Mapa staza, pancerice, brzina i planiranje ski vikenda.">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skijanje u Alpima i Val Thorens | Stefan Bujic</title>
+  <meta name="description" content="Vodič za rekreativno skijanje, mapu staza, ski opremu i planiranje puta u Val Thorensu.">
   <meta name="author" content="Stefan Bujic">
   <meta name="keywords" content="skijanje, Val Thorens, mapa staza, ski oprema, ski pas, alpske staze">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://bujkeza.github.io/projekat/">
+  <link rel="canonical" href="https://bujkeza.github.io/projekat/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.min.css">
-  <!-- Google Analytics (GA4) placeholder - zameni G-XXXXXXXXXX svojim ID-jem -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
+  <link rel="preload" href="styles.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="styles.min.css"></noscript>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Skijanje u Alpima i Val Thorens | Stefan Bujic",
+    "description": "Vodič za rekreativno skijanje, mapu staza, ski opremu i planiranje puta u Val Thorensu.",
+    "url": "https://bujkeza.github.io/projekat/",
+    "author": {
+      "@type": "Person",
+      "name": "Stefan Bujic"
+    },
+    "inLanguage": "sr"
+  }
   </script>
 </head>
 <body>
@@ -27,36 +31,33 @@
     <div class="container nav-row">
       <a class="brand" href="index.html">Ski Log</a>
       <nav aria-label="Glavna navigacija">
-        <a href="index.html" title="Početna stranica">Početna</a>
-        <a href="staze.html" title="Mapa staza Val Thorens">Staze</a>
-        <a href="oprema.html" title="Ski oprema i flex">Oprema</a>
-        <a href="plan.html" title="Planiranje puta">Planiranje</a>
+        <a href="index.html">Početna</a>
+        <a href="staze.html">Mapa staza</a>
+        <a href="oprema.html">Oprema</a>
+        <a href="plan.html">Planiranje</a>
       </nav>
     </div>
   </header>
   <main id="top" class="container">
     <section class="hero">
       <h1>Skijanje i alpske staze — Val Thorens</h1>
-      <p>Pregled mape staza, iznajmljivanja opreme i pripreme za duže ski-dane u Les Trois Vallées.</p>
+      <p>Pregled mape staza, iznajmljivanja opreme i pripreme za ski-dane u Les Trois Vallées.</p>
       <div class="actions">
         <a class="btn primary" href="oprema.html">Proveri opremu</a>
         <a class="btn secondary" href="staze.html">Mapa staza</a>
-        <button id="shareBtn" class="btn secondary" type="button">Podeli stranicu</button>
-        <a class="btn secondary" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbujkeza.github.io%2Fprojekat%2F" target="_blank" rel="noopener">Facebook Share</a>
+        <button id="shareBtn" class="btn secondary" type="button">Kopiraj link</button>
       </div>
     </section>
-
     <section class="grid-2">
       <article class="card">
         <h2><a href="staze.html">Mapa staza i sektori</a></h2>
         <p>Plave, crvene i crne staze na preko 2.300 m, Péclet, Cime Caron i Plein Sud.</p>
-        <img src="val-thorens-piste-map.jpeg" alt="Mapa ski staza Val Thorens u Francuskim Alpima">
-        <p class="source-note">Izvor mape: Wikimedia Commons (Val Thorens ski resort map).</p>
+        <img src="val-thorens-piste-map.jpg" width="960" height="540" alt="Mapa ski staza Val Thorens">
       </article>
       <article class="card">
         <h2><a href="oprema.html">Skije i pancerice</a></h2>
-        <p>Kompletna oprema: carving skije, štapovi, pancerice, kaciga, naočare i rukavice.</p>
-        <img src="ski-equipment.jpeg" alt="Kompletna alpska ski oprema na snegu">
+        <p>Carving skije, štapovi, pancerice, kaciga, naočare i rukavice.</p>
+        <img src="ski-equipment.jpg" width="960" height="540" alt="Kompletna alpska ski oprema na snegu">
       </article>
     </section>
   </main>
