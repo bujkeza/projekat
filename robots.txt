@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stefanbujic.github.io/StefanBujicIT2026/sitemap.xml
